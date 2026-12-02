@@ -107,7 +107,7 @@ Con medaglioni da 100 g serve calore alto per poco tempo: la sfoglia si colora p
 | --- | --- | --- | --- |
 | Friggitrice ad aria, da frigo | 190–200 °C | 12–13 min | Massimo 4 pezzi, distanziati. A 180 °C per 20 minuti la carne risulta troppo cotta |
 | Forno statico, da frigo | 200 °C, preriscaldato | 20–25 min | Con la griglia di sfoglia sopra, qualche minuto in più |
-| Da congelati, senza scongelare | 170–180 °C | 20–25 min | Spennella con il tuorlo poco prima di infornare |
+| Da congelati, senza scongelare | 180 °C | 25 min pre-risclada friggitrice 3 min  | Spennella con il tuorlo poco prima di infornare |
 
 **Temperatura al cuore**  
 Togli la carne a 58–60 °C. Nei 5 minuti di riposo arriva a 63 °C e resta rosata.
