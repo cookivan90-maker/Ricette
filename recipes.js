@@ -12,6 +12,7 @@ const CATEGORY_ORDER = [
     "Contorni",
     "Pane e lievitati",
     "Dolci",
+    "Salse",
     "Salse e conserve",
     "Altro"
 ];
