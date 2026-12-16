@@ -1,4 +1,4 @@
-<!-- categoria: Salse -->
+<!-- categoria: Salse e conserve -->
 
 # Demiglace Ceci e Miso
 
