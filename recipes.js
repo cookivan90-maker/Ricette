@@ -5,6 +5,7 @@ const listHeading = document.getElementById("list-heading");
 // Ordine in cui compaiono le categorie nel menu.
 // Le categorie non presenti qui vengono aggiunte in fondo, in ordine alfabetico.
 const CATEGORY_ORDER = [
+    "Menù completi",
     "Antipasti e secondi",
     "Primi e noodles",
     "Ravioli e dumpling",
